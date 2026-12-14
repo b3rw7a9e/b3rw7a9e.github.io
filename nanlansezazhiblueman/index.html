@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男蓝色杂志blueman_男士时尚影像志_男性生活方式与穿搭指南</title>
+<meta name="description" content="男蓝色杂志blueman是一本面向都市男性的时尚影像志，聚焦蓝调美学、穿搭指南、质感生活与人物访谈，提供专业、克制且有态度的男性生活方式内容。">
+<meta name="keywords" content="男蓝色杂志blueman,男士时尚杂志,蓝色穿搭,男性生活方式,男装指南,BLUEMAN">
+<meta property="og:title" content="男蓝色杂志blueman_男士时尚影像志">
+<meta property="og:description" content="男蓝色杂志blueman聚焦蓝调美学、男士穿搭与质感生活，为都市男性提供有态度的影像志与生活方式指南。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e2a4d'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' fill='%237fb4e8' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --blue-900:#0a1f38;
+  --blue-800:#0e2a4d;
+  --blue-700:#14406f;
+  --blue-600:#1f5a97;
+  --blue-500:#2f7ec4;
+  --blue-300:#7fb4e8;
+  --blue-100:#dbeaf9;
+  --ink:#12202f;
+  --ink-soft:#41566c;
+  --paper:#f4f8fc;
+  --card:#ffffff;
+  --line:#d7e3ef;
+  --accent:#f0b429;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(14,42,77,.10);
+  --shadow-hover:0 18px 44px rgba(14,42,77,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue-600);text-decoration:none}
+a:hover{color:var(--blue-800)}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,2.4vw,2.15rem)}
+h3{font-size:clamp(1.1rem,1.5vw,1.32rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--blue-300);outline-offset:2px;border-radius:6px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.15rem,2.1vw,1.5rem);
+  font-weight:800;letter-spacing:.02em;
+  color:var(--blue-800);
+  display:inline-flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:1.9em;height:1.9em;border-radius:10px;
+  background:linear-gradient(135deg,var(--blue-800),var(--blue-500));
+  color:#fff;display:grid;place-items:center;font-size:.72em;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--blue-800);color:#fff;border:0;
+  padding:.55rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--blue-100);color:var(--blue-800)}
+.main-nav a.active{background:var(--blue-800);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(47,126,196,.28),transparent 62%),
+    radial-gradient(700px 400px at 6% 110%,rgba(240,180,41,.16),transparent 60%),
+    linear-gradient(160deg,var(--blue-900) 0%,var(--blue-800) 46%,#123a63 100%);
+  color:#eaf3fb;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.6rem,6vw,4.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.18em;
+  color:var(--blue-300);border:1px solid rgba(127,180,232,.45);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;text-transform:uppercase;
+}
+.hero h1{
+  font-size:clamp(1.9rem,3.9vw,3.05rem);margin-bottom:.7rem;color:#fff;
+}
+.hero h1 em{font-style:normal;color:var(--blue-300)}
+.hero .lede{color:#c7dcf0;font-size:clamp(1rem,1.2vw,1.12rem);max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.75rem 1.4rem;border-radius:12px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.97rem;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--blue-500),var(--blue-300));color:#06213c}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(47,126,196,.42);color:#06213c}
+.btn-ghost{background:transparent;border-color:rgba(127,180,232,.55);color:#dbeaf9}
+.btn-ghost:hover{background:rgba(127,180,232,.14);color:#fff}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:22px;box-shadow:0 26px 60px rgba(4,17,33,.55);
+  border:1px solid rgba(127,180,232,.28);
+  transition:transform .5s ease;
+}
+.hero-media img:hover{transform:translateY(-6px) scale(1.01)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(127,180,232,.22)}
+.hero-stats div strong{display:block;font-size:clamp(1.25rem,2vw,1.7rem);color:#fff}
+.hero-stats div span{font-size:.85rem;color:#9fc2e2}
+
+/* ---------- Section base ---------- */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{max-width:70ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head .eyebrow{
+  font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--blue-600);
+  text-transform:uppercase;margin-bottom:.5rem;display:block;
+}
+.section-head p{color:var(--ink-soft)}
+.band-alt{background:linear-gradient(180deg,#eef5fc,#f8fbfe)}
+
+/* ---------- Feature cards ---------- */
+.card-grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem);grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--blue-300)}
+.card .icon{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--blue-100);color:var(--blue-700);font-size:1.25rem;margin-bottom:.9rem;font-weight:700;
+}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--ink-soft);margin-bottom:0;font-size:.96rem}
+
+/* ---------- Editorial list ---------- */
+.editorial{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+.article-card{
+  display:grid;grid-template-columns:180px 1fr;gap:1.1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;margin-bottom:1rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+.article-card:hover{transform:translateX(4px);box-shadow:var(--shadow-hover)}
+.article-card img{border-radius:12px;height:100%;object-fit:cover;aspect-ratio:4/3}
+.article-card h3{font-size:1.06rem;margin-bottom:.4rem}
+.article-card p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.7rem}
+.meta{font-size:.8rem;color:#6b829a;display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}
+
+/* interaction buttons */
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.7rem}
+.chip-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.chip-btn:hover{border-color:var(--blue-500);color:var(--blue-700);background:var(--blue-100)}
+.chip-btn.on{background:var(--blue-800);border-color:var(--blue-800);color:#fff}
+.chip-btn.on.like{background:#c0392b;border-color:#c0392b;color:#fff}
+
+/* sidebar box */
+.side-box{
+  background:linear-gradient(160deg,var(--blue-800),var(--blue-700));
+  color:#e8f1fa;border-radius:var(--radius);padding:1.6rem 1.5rem;
+}
+.side-box h3{color:#fff}
+.side-box p{color:#c2d8ec;font-size:.94rem}
+.side-list{list-style:none;padding:0;margin:1rem 0 0}
+.side-list li{
+  padding:.6rem 0;border-bottom:1px dashed rgba(127,180,232,.3);
+  display:flex;justify-content:space-between;gap:.6rem;font-size:.92rem;color:#d6e6f5;
+}
+.side-list li:last-child{border-bottom:0}
+.side-list b{color:var(--blue-300);font-weight:700}
+
+/* ---------- Filter + gallery ---------- */
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--blue-500);color:var(--blue-700)}
+.filter-btn.active{background:var(--blue-800);color:#fff;border-color:var(--blue-800)}
+.search-box{position:relative;margin-left:auto;min-width:210px;flex:1 1 210px;max-width:340px}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--blue-500);box-shadow:0 0 0 3px rgba(47,126,196,.15)}
+.search-box::before{content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--blue-500);font-size:1.05rem}
+.gallery-grid{display:grid;gap:clamp(.9rem,2vw,1.5rem);grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.gallery-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.gallery-item:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.gallery-item img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.gallery-item:hover img{transform:scale(1.05)}
+.gallery-body{padding:1.1rem 1.2rem 1.3rem}
+.gallery-body h3{font-size:1.02rem;margin-bottom:.35rem}
+.gallery-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.6rem}
+.tag{display:inline-block;font-size:.75rem;background:var(--blue-100);color:var(--blue-700);padding:.15rem .6rem;border-radius:999px;font-weight:600}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- Quote ---------- */
+.quote-band{
+  background:linear-gradient(135deg,var(--blue-900),var(--blue-700));color:#e9f2fb;
+  border-radius:24px;padding:clamp(2rem,5vw,3.4rem) clamp(1.4rem,4vw,3rem);
+  position:relative;overflow:hidden;
+}
+.quote-band::after{
+  content:"";position:absolute;inset:auto -60px -80px auto;width:280px;height:280px;
+  background:radial-gradient(circle,rgba(127,180,232,.35),transparent 70%);border-radius:50%;
+}
+.quote-band blockquote{margin:0;font-size:clamp(1.1rem,2vw,1.5rem);line-height:1.7;font-weight:600;max-width:36ch}
+.quote-band cite{display:block;margin-top:1rem;font-style:normal;color:var(--blue-300);font-size:.9rem;letter-spacing:.06em}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--blue-100)}
+.faq-q .plus{color:var(--blue-600);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* ---------- Footer ---------- */
+.site-footer{background:var(--blue-900);color:#b9cfe4;padding:clamp(2.4rem,5vw,3.4rem) 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr;align-items:start}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#b9cfe4;font-size:.92rem}
+.site-footer a:hover{color:var(--blue-300)}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(127,180,232,.2);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#8fadc9;
+}
+
+/* ---------- Floating elements ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--blue-800);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(10,31,56,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px);background:var(--blue-600)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:90;
+  background:var(--blue-800);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(10,31,56,.4);opacity:0;pointer-events:none;transition:all .3s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1;max-width:640px}
+  .editorial{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    margin-left:0;width:100%;max-height:0;overflow:hidden;
+    transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.5rem 0 .8rem}
+  .main-nav a{text-align:center}
+  .article-card{grid-template-columns:1fr}
+  .article-card img{height:auto;aspect-ratio:16/9}
+  .search-box{margin-left:0;max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .quote-band blockquote{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="男蓝色杂志blueman 首页">
+      <span class="mark" aria-hidden="true">B</span>男蓝色杂志blueman
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于本刊</a></li>
+        <li><a href="#columns">栏目结构</a></li>
+        <li><a href="#stories">影像故事</a></li>
+        <li><a href="#style">蓝色系穿搭</a></li>
+        <li><a href="#people">封面人物</a></li>
+        <li><a href="#faq">读者问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">BLUEMAN · NO.48 · 2026 WINTER</span>
+      <h1 id="heroTitle">男蓝色杂志blueman：在<em>蓝调</em>里，看见男性的下一面</h1>
+      <p class="lede">男蓝色杂志blueman是一本以蓝色为精神底色的男性影像志。我们用克制的镜头语言、扎实的采编与真实的穿着场景，记录当代都市男性在衣着、器物、职业与情绪上的细微变化，帮读者把喜欢的生活穿在身上。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#columns">浏览本期栏目</a>
+        <a class="btn btn-ghost" href="#people">查看封面人物</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>48</strong><span>已发行期数</span></div>
+        <div><strong>126</strong><span>深度人物访谈</span></div>
+        <div><strong>3,400+</strong><span>张原创棚拍影像</span></div>
+        <div><strong>16</strong><span>城市限定拍摄地</span></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=900&q=70" alt="身穿深蓝色大衣的都市男性在男蓝色杂志blueman冬季封面拍摄现场" width="900" height="1100" loading="eager">
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" aria-labelledby="aboutTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">About Bluemans</span>
+      <h2 id="aboutTitle">一本把「蓝色」当作方法的男性杂志</h2>
+      <p>男蓝色杂志blueman创刊于 2015 年，最初只是一份在城市咖啡馆里免费取阅的双月小册，如今已成长为覆盖男装、配饰、都市生活与人物故事的综合型男性刊物。我们相信，颜色不是装饰，而是一种态度：蓝色冷静、耐看、留有余地，正如成熟男性的穿着方式——不喧哗，但经得起近距离审视。</p>
+    </div>
+    <div class="card-grid">
+      <article class="card">
+        <div class="icon" aria-hidden="true">01</div>
+        <h3>影像采编</h3>
+        <p>每期由固定摄影团队主导造型，从面料垂坠、剪裁线条到街角光线，全部真实出镜，不使用过度后期的合成图，让读者能据此判断衣服上身效果。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">02</div>
+        <h3>声音实录</h3>
+        <p>人物专访保留受访者的原话节奏，探讨设计、手艺与职业抉择，呈现男性在职业中场最真实的困惑与取舍，而非包装过的成功学。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">03</div>
+        <h3>生活提案</h3>
+        <p>从通勤包、腕表到居住空间的色彩搭配，男蓝色杂志blueman以克制的方式给出可执行清单，避免浮夸堆砌，强调长期使用的耐看与耐用。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">04</div>
+        <h3>读者社群</h3>
+        <p>与城市书店、买手店和独立裁缝工坊合作举办小型分享会，让编辑与读者面对面交流，把纸面之外的讨论延续到真实生活场景。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- COLUMNS -->
+<section id="columns" class="band-alt" aria-labelledby="columnsTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Columns</span>
+      <h2 id="columnsTitle">每期固定栏目：从衣橱到日程的完整结构</h2>
+      <p>男蓝色杂志blueman的栏目不是随机拼贴，而是按读者一天的真实动线设计：出门、通勤、工作、独处、社交。本期共设六个栏目，每篇内容均标注拍摄地与造型师信息，便于读者溯源。</p>
+    </div>
+    <div class="card-grid">
+      <article class="card">
+        <div class="icon" aria-hidden="true">蓝</div>
+        <h3>蓝线上身</h3>
+        <p>以靛蓝、雾蓝、藏青、灰蓝四组色阶为轴，拆解同一件单品在三种肤色与身形下的效果，给出可复制的搭配比例，是男蓝色杂志blueman最受欢迎的常驻栏目。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">布</div>
+        <h3>面料手记</h3>
+        <p>走访织造工坊，记录羊毛、双面呢、丹宁与亚麻的织级与克重，解释为什么一件衣服值这个价，帮助读者脱离只看品牌的消费惯性。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">城</div>
+        <h3>城市动线</h3>
+        <p>选取一座城市，用一条通勤路线串起咖啡馆、裁缝铺与展厅，推荐适配当地气候的穿着组合，让服饰选择回到真实的环境里。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">物</div>
+        <h3>长物十件</h3>
+        <p>每期挑选十件能陪伴五年以上的物件：皮具、钢笔、腕表、帆布包，说明它们的损耗方式与养护方法，强调「用旧」比「买新」更有价值。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">声</div>
+        <h3>对谈</h3>
+        <p>与设计师、建筑师、乐队主唱、厨师对谈，围绕一个具体问题展开三小时记录，保留犹豫和停顿，呈现比结论更动人的过程。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">影</div>
+        <h3>棚拍故事</h3>
+        <p>公开封面拍摄的幕后：如何确定灯光色温、模特动线如何与服装结构配合，以及一组照片从构想到落地的完整记录。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- STORIES -->
+<section id="stories" aria-labelledby="storiesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Editorial Stories</span>
+      <h2 id="storiesTitle">本期精选：从街角到工坊的影像纪实</h2>
+      <p>以下四篇为本期重点报道，均由男蓝色杂志blueman编辑部实地采写。内容涉及气候、职业与穿着之间的关系，读者可按兴趣展开阅读，也欢迎在文末参与互动。</p>
+    </div>
+
+    <div class="editorial">
+      <div class="stories-list" id="storiesList">
+        <article class="article-card" data-story>
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=520&q=70" alt="穿着蓝色工装外套的男性站在城市街角，男蓝色杂志blueman街拍纪实" width="520" height="390" loading="lazy">
+          <div>
+            <h3>一件穿十年的蓝工装，如何养出层次</h3>
+            <p>在纺织厂的旧仓库里，我们跟着一位老裁缝看一块丹宁从硬到软的完整过程。他说，衣服的褶皱不是瑕疵，而是时间留下的记录；真正的质感，来自穿着者日复一日的动作。</p>
+            <div class="meta">
+              <span>文 / 陈砚</span><span>摄影 / 林知白</span><span>阅读约 6 分钟</span>
+            </div>
+            <div class="actions">
+              <button class="chip-btn like" data-like aria-pressed="false">♡ 点赞 <b data-count>128</b></button>
+              <button class="chip-btn fav" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="chip-btn share" data-share>↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-story>
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=520&q=70" alt="身穿藏青色高领毛衣的男士肖像，男蓝色杂志blueman人物专栏" width="520" height="390" loading="lazy">
+          <div>
+            <h3>藏青高领之下：一位调音师的冬季衣橱</h3>
+            <p>他的工作每天要戴着耳机坐上八小时，对衣物摩擦声特别敏感。于是衣橱只剩三种面料：细摇粒绒、高支棉与无里衬羊毛。这种极简并非刻意，而是职业长期塑造出的选择。</p>
+            <div class="meta">
+              <span>文 / 苏见川</span><span>摄影 / 何岸</span><span>阅读约 5 分钟</span>
+            </div>
+            <div class="actions">
+              <button class="chip-btn like" data-like aria-pressed="false">♡ 点赞 <b data-count>214</b></button>
+              <button class="chip-btn fav" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="chip-btn share" data-share>↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-story>
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=520&q=70" alt="蓝色系配饰平铺展示，包括皮质钱包与蓝色腕表，男蓝色杂志blueman配饰专栏" width="520" height="390" loading="lazy">
+          <div>
+            <h3>蓝色配饰的分寸：从腕带到包带的克制法则</h3>
+            <p>全身只有一个视觉焦点，是男蓝色杂志blueman反复强调的原则。本期我们用六组实拍说明，如何在同一套服装里只保留一处蓝色点缀，让整体听起来更"安静"，也更耐看。</p>
+            <div class="meta">
+              <span>文 / 沈岸</span><span>摄影 / 罗序</span><span>阅读约 4 分钟</span>
+            </div>
+            <div class="actions">
+              <button class="chip-btn like" data-like aria-pressed="false">♡ 点赞 <b data-count>96</b></button>
+              <button class="chip-btn fav" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="chip-btn share" data-share>↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-story>
+          <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=520&q=70" alt="男性在黄昏光线下整理衣领，男蓝色杂志blueman封面拍摄花絮" width="520" height="390" loading="lazy">
+          <div>
+            <h3>封面幕后：如何让一束侧光说完整个人</h3>
+            <p>本期封面拍摄只用了两盏灯，摄影师把主灯压在模特右后方，让光沿着肩线滑下。编辑说，男性的轮廓感不在于肌肉，而在于肩颈之间那条清晰的线。</p>
+            <div class="meta">
+              <span>文 / 温言</span><span>摄影 / 何岸</span><span>阅读约 5 分钟</span>
+            </div>
+            <div class="actions">
+              <button class="chip-btn like" data-like aria-pressed="false">♡ 点赞 <b data-count>173</b></button>
+              <button class="chip-btn fav" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="chip-btn share" data-share>↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <aside class="side-box" aria-label="本期导读与阅读数据">
+        <h3>本期阅读数据</h3>
+        <p>编辑部根据过去三个月的读者反馈，整理出最受关注的选题方向，供新读者快速进入男蓝色杂志blueman的内容体系。</p>
+        <ul class="side-list">
+          <li><span>蓝色系穿搭拆解</span><b>34%</b></li>
+          <li><span>面料与工艺探访</span><b>26%</b></li>
+          <li><span>人物深度对谈</span><b>21%</b></li>
+          <li><span>城市动线推荐</span><b>12%</b></li>
+          <li><span>长物养护清单</span><b>7%</b></li>
+        </ul>
+        <p style="margin-top:1.2rem;font-size:.88rem;color:#a8c6e2">数据来源：男蓝色杂志blueman 2026 年 9 月至 11 月读者问卷，有效样本 1,860 份。</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section aria-label="编者按">
+  <div class="wrap">
+    <div class="quote-band">
+      <blockquote>“男性时尚最容易被误解的地方，是把复杂当成高级。男蓝色杂志blueman想做的，是把复杂的判断变成简单的选择。”</blockquote>
+      <cite>—— 编辑部 卷首语 · 2026 年冬季刊</cite>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY / STYLE -->
+<section id="style" class="band-alt" aria-labelledby="styleTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Blue Wardrobe</span>
+      <h2 id="styleTitle">蓝色系穿搭图谱：可按场景筛选的实拍参考</h2>
+      <p>以下图集按场景分类，均为男蓝色杂志blueman原创拍摄。点击标签可筛选，也可用搜索框输入「通勤」「羊毛」等关键词实时过滤，帮助你在出门前更快找到参考。</p>
+    </div>
+
+    <div class="toolbar" role="group" aria-label="图集筛选工具">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="通勤">通勤</button>
+      <button class="filter-btn" data-filter="休闲">休闲</button>
+      <button class="filter-btn" data-filter="正装">正装</button>
+      <button class="filter-btn" data-filter="户外">户外</button>
+      <div class="search-box">
+        <input type="search" id="styleSearch" placeholder="搜索面料、颜色或场景" aria-label="搜索穿搭图谱">
+      </div>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <article class="gallery-item" data-tags="通勤 羊毛">
+        <img src="https://images.unsplash.com/photo-1516826957135-700dedea698c?auto=format&fit=crop&w=640&q=70" alt="灰色羊毛大衣搭配藏青围巾的通勤造型，男蓝色杂志blueman蓝色系穿搭" width="640" height="480" loading="lazy">
+        <div class="gallery-body">
+          <span class="tag">通勤</span>
+          <h3>灰蓝羊毛大衣 × 藏青围巾</h3>
+          <p>适合北方初冬的早晚通勤。大衣选双面呢，重量轻但挺括，围巾用同色系深一度，避免整体发灰。</p>
+        </div>
+      </article>
+
+      <article class="gallery-item" data-tags="休闲 丹宁">
+        <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=640&q=70" alt="蓝色丹宁外套搭配白色针织衫的休闲造型，男蓝色杂志blueman日常穿搭" width="640" height="480" loading="lazy">
+        <div class="gallery-body">
+          <span class="tag">休闲</span>
+          <h3>中蓝丹宁 × 奶白针织</h3>
+          <p>周末出行的稳妥组合。丹宁选未水洗的原色，落色慢，白色针织负责提亮肤色，整体不显沉闷。</p>
+        </div>
+      </article>
+
+      <article class="gallery-item" data-tags="正装 衬衫">
+        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=640&q=70" alt="蓝色细条纹衬衫搭配深蓝西裤的正装造型，男蓝色杂志blueman正装指南" width="640" height="480" loading="lazy">
+        <div class="gallery-body">
+          <span class="tag">正装</span>
+          <h3>细条纹衬衫 × 深蓝西裤</h3>
+          <p>正式场合里比纯白衬衫更耐看的选择。条纹间距控制在 4 毫米上下，远看是纯色，近看有层次。</p>
+        </div>
+      </article>
+
+      <article class="gallery-item" data-tags="户外 功能">
+        <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=640&q=70" alt="雾蓝色防水夹克搭配深色长裤的户外造型，男蓝色杂志blueman户外穿搭" width="640" height="480" loading="lazy">
+        <div class="gallery-body">
+          <span class="tag">户外</span>
+          <h3>雾蓝防水夹克 × 深灰长裤</h3>
+          <p>低饱和的雾蓝在野外更耐脏。夹克下摆留出活动余量，袖口用魔术贴收口，兼顾防风与利落。</p>
+        </div>
+      </article>
+
+      <article class="gallery-item" data-tags="通勤 针织">
+        <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=640&q=70" alt="藏青高领针织衫搭配皮带的简约造型，男蓝色杂志blueman针织专题" width="640" height="480" loading="lazy">
+        <div class="gallery-body">
+          <span class="tag">通勤</span>
+          <h3>藏青高领针织 × 棕色皮带</h3>
+          <p>单色穿搭靠材质对比撑起层次。高领选细支羊毛，贴身但不紧，皮带用暖棕打破冷调，平衡冷暖。</p>
+        </div>
+      </article>
+
+      <article class="gallery-item" data-tags="休闲 配饰">
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=640&q=70" alt="蓝色帆布包与皮质钱包的配饰组合，男蓝色杂志blueman长物推荐" width="640" height="480" loading="lazy">
+        <div class="gallery-body">
+          <span class="tag">休闲</span>
+          <h3>蓝色帆布包 × 植鞣钱包</h3>
+          <p>通勤之外的轻出行。帆布包选厚磅数，能立住形状；钱包用植鞣皮，跟随使用半年后颜色会自然加深。</p>
+        </div>
+      </article>
+    </div>
+
+    <p class="no-result" id="noResult">没有找到匹配的内容，试试换一个关键词，例如「通勤」或「羊毛」。</p>
+  </div>
+</section>
+
+<!-- PEOPLE -->
+<section id="people" aria-labelledby="peopleTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Cover People</span>
+      <h2 id="peopleTitle">封面人物：他们如何与蓝色相处</h2>
+      <p>男蓝色杂志blueman每期邀请一位在各自领域持续深耕的男性进行长谈，话题从衣着延伸到职业与生活节奏。以下为本期三位受访者的片段记录。</p>
+    </div>
+    <div class="card-grid">
+      <article class="card">
+        <div class="icon" aria-hidden="true">船</div>
+        <h3>顾临川 · 家具设计师</h3>
+        <p>“我做椅子做了十四年，最常穿的是同一件蓝色工装衬衫。它陪我在车间里锯木头、打样、试坐。衣服被磨白的部分，正好是我最常活动的位置，这就是一种身体和物件的对话。”他说，蓝色让人安静，能专注在结构本身。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">声</div>
+        <h3>许听 · 现场录音师</h3>
+        <p>长期在户外采集声音，他的衣橱几乎全是低饱和的蓝灰色调。“太亮的外套会反射，也不耐脏。我更喜欢雾蓝，落一点灰尘也不显眼。”他认为穿着应当服务于工作状态，而不是成为负担。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">刀</div>
+        <h3>郑允之 · 独立料理人</h3>
+        <p>后厨的高温与油烟让面料选择变得苛刻。他最终留下三件亚麻蓝衬衫，每天换洗。“亚麻会皱，但它透气，而且洗得越多次越软。很多事需要时间，衣服也是。”他的小店只做中午一档，午后收工。</p>
+      </article>
+    </div>
+    <div class="toolbar" style="margin-top:1.6rem">
+      <button class="btn btn-primary" id="copyLink">复制本期人物链接</button>
+      <button class="btn btn-ghost" id="shareTip" style="color:var(--blue-700);border-color:var(--blue-300)">分享给朋友</button>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="band-alt" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Reader Q&amp;A</span>
+      <h2 id="faqTitle">读者常问：关于订阅、投稿与拍摄</h2>
+      <p>男蓝色杂志blueman编辑部每月收到大量读者来信，这里集中回答最常被问到的六个问题。点击问题即可展开查看答复。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">杂志多久出版一期，如何订阅？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>男蓝色杂志blueman目前为双月刊，每年 6 期，逢双数月发行。年度订阅包括纸质版与电子版，可在官网邮箱留下地址后由编辑部对接寄送；部分城市书店与买手店也提供单期购买。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">普通读者可以投稿吗，题材有限制吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>欢迎投稿。我们接受三类内容：个人衣橱观察、面料与工艺的手记、城市生活片段。篇幅建议 800 至 2000 字，配图为原图，注明拍摄地点。经审核录用后，作者将获得当期样刊与署名。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面的穿搭图谱可以转载或引用吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>非商业用途的社交分享与引用，请保留「男蓝色杂志blueman」署名与原文链接。商业使用、品牌合作或二次修改请联系编辑部取得书面授权。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">拍摄合作如何申请，需要准备什么材料？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>请准备品牌或项目简介、产品目录与可拍摄样品的说明。编辑部会在收到后两周内回复，并安排初步沟通，确认选题方向、造型方案与拍摄周期后再进入正式排期。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么推荐的配色大多是蓝色系？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>蓝色对亚洲男性的肤色适配度较高，且在不同光线与季节下都能保持稳定观感。男蓝色杂志blueman并不是排斥其他颜色，而是希望读者先建立一套可靠的基准色，再向外扩展。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">往期内容在哪里可以查看？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>往期封面与栏目目录可在编辑部合作书店的历史展架上查阅。已公开的访谈与部分图文，会在本页的影像故事板块逐步更新，敬请留意下一期推送。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>男蓝色杂志blueman</h4>
+        <p style="font-size:.92rem">聚焦蓝调美学的男性影像志，以真实拍摄与克制表达，提供关于穿着、器物与生活的长期参考。内容覆盖男装指南、面料工艺、人物对谈与城市生活。</p>
+        <p style="font-size:.86rem;color:#8fadc9">本页展示内容为品牌编辑部策划呈现，部分背景与数据用于说明栏目结构。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-links">
+          <li><a href="#about">关于本刊</a></li>
+          <li><a href="#columns">栏目结构</a></li>
+          <li><a href="#stories">影像故事</a></li>
+          <li><a href="#style">蓝色系穿搭</a></li>
+          <li><a href="#faq">读者问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系编辑部</h4>
+        <ul class="footer-links">
+          <li>邮箱：editor@bluemanmag.cn</li>
+          <li>投稿：submit@bluemanmag.cn</li>
+          <li>拍摄合作：shoot@bluemanmag.cn</li>
+          <li>地址：城市文化街区 3 号楼 502</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 男蓝色杂志blueman 编辑部</span>
+      <span>页面更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Periodical",
+  "name": "男蓝色杂志blueman",
+  "alternateName": "BLUEMAN",
+  "description": "男蓝色杂志blueman是一本面向都市男性的时尚影像志，聚焦蓝调美学、穿搭指南、质感生活与人物访谈。",
+  "inLanguage": "zh-CN",
+  "datePublished": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "男蓝色杂志blueman 编辑部",
+    "email": "editor@bluemanmag.cn"
+  },
+  "about": ["男士时尚杂志", "蓝色穿搭", "男性生活方式"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(mainNav.querySelectorAll('a'), function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Like / Favorite ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('[data-count]');
+      var n = parseInt(countEl.textContent, 10);
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      countEl.textContent = on ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = on ? '♥ 已赞 ' : '♡ 点赞 ';
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，稍后可在本期目录查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- Share buttons ---------- */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('已生成分享提示：可将本页链接发送给朋友');
+    });
+  });
+
+  /* ---------- Copy link ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href.split('#')[0] + '#people';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('链接已就绪，请手动复制地址栏内容');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏内容');
+    }
+  });
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('分享提示：复制本页链接即可分享给朋友');
+  });
+
+  /* ---------- Filter + Search ---------- */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#galleryGrid .gallery-item'));
+  var searchInput = document.getElementById('styleSearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = (item.getAttribute('data-tags') || '') + ' ' + item.textContent;
+      var matchFilter = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchSearch = !q || tags.toLowerCase().indexOf(q) !== -1;
+      var show = matchFilter && matchSearch;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '';
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
