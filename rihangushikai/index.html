@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩股市开盘下跌_日经指数与韩国KOSPI早盘行情_亚太市场风险解析</title>
+<meta name="description" content="聚焦日韩股市开盘下跌，解读日经225与韩国KOSPI早盘走低的原因、板块结构与资金动向，提供亚太市场风险观察与后市研判。">
+<meta name="keywords" content="日韩股市开盘下跌,日经指数,韩国KOSPI,亚太市场,早盘行情,风险偏好">
+<meta name="author" content="东洋市场观察">
+<meta property="og:title" content="日韩股市开盘下跌_日经指数与韩国KOSPI早盘行情_亚太市场风险解析">
+<meta property="og:description" content="聚焦日韩股市开盘下跌，解读日经225与韩国KOSPI早盘走低的原因、板块结构与资金动向，提供亚太市场风险观察与后市研判。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#14405f;
+  --brand-light:#3f8ab8;
+  --accent:#c8602f;
+  --accent-soft:#f2d8c9;
+  --ink:#1b2733;
+  --ink-soft:#41505f;
+  --muted:#6b7a8a;
+  --line:#dbe4ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,64,95,.10);
+  --shadow-hover:0 14px 34px rgba(20,64,95,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.35;color:var(--brand-deep);margin:0 0 .6em;}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92%);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 12px rgba(20,64,95,.06);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;color:var(--brand-deep);letter-spacing:.02em;}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  position:relative;
+}
+.logo-mark::after{
+  content:"";position:absolute;right:6px;bottom:7px;width:14px;height:2px;background:#fff;border-radius:2px;
+  box-shadow:0 -6px 0 #fff,0 -12px 0 rgba(255,255,255,.55);
+}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.3rem;}
+.main-nav a{display:block;padding:.45rem .8rem;border-radius:8px;font-size:.95rem;color:var(--ink-soft);font-weight:600;}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--bg);color:var(--brand);text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .8rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#14405f 0%,#1f5f8b 55%,#2c7ba8 100%);
+  color:#eaf3fa;padding:4rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 85% 15%,rgba(242,216,201,.20),transparent 42%),
+    radial-gradient(circle at 8% 82%,rgba(255,255,255,.10),transparent 40%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;margin-bottom:1rem;
+}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:#ffb38a;box-shadow:0 0 0 4px rgba(255,179,138,.28);animation:pulse 2.4s infinite;}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+.hero h1{font-size:clamp(1.8rem,4vw,2.9rem);color:#fff;margin-bottom:.7rem;letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:#ffd2b6;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#d6e8f4;max-width:36em;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.3rem;}
+.chip{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  border-radius:999px;padding:.28rem .8rem;font-size:.82rem;color:#e8f2f9;
+}
+.hero-card{
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(4px);
+}
+.hero-card h2{color:#fff;font-size:1.05rem;margin-bottom:.8rem;}
+.quote-row{display:flex;justify-content:space-between;align-items:baseline;padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.22);font-size:.92rem;}
+.quote-row:last-child{border-bottom:0;}
+.quote-row .name{color:#d9e9f3;}
+.quote-row .val{font-weight:800;font-variant-numeric:tabular-nums;}
+.down{color:#ffb38a;}
+.hero-note{font-size:.78rem;color:#b9d5e7;margin-top:.7rem;}
+
+/* section common */
+section{padding:3.2rem 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head .tag{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+.section-head p{color:var(--ink-soft);margin:0;}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9d0e2;}
+.card-media{aspect-ratio:16/9;overflow:hidden;background:#cfe0ec;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.08rem;margin:0;}
+.card-body p{color:var(--ink-soft);font-size:.92rem;margin:0;}
+.card-tag{font-size:.75rem;font-weight:800;color:var(--brand);letter-spacing:.06em;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.7rem;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted);}
+
+/* article list */
+.article-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.article-item:hover{border-color:#b9d0e2;box-shadow:var(--shadow-hover);}
+.article-item time{
+  font-size:.78rem;font-weight:800;color:var(--brand);background:var(--bg);
+  border:1px solid var(--line);border-radius:9px;padding:.4rem .5rem;text-align:center;min-width:64px;
+}
+.article-item h3{font-size:1rem;margin:0 0 .3rem;}
+.article-item p{margin:0;color:var(--ink-soft);font-size:.9rem;}
+
+/* data table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem;}
+caption{text-align:left;padding:.9rem 1rem;font-weight:800;color:var(--brand-deep);border-bottom:1px solid var(--line);}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:#edf4f9;color:var(--brand-deep);font-size:.85rem;letter-spacing:.04em;}
+tbody tr:hover{background:#f7fbfd;}
+tbody tr:last-child td{border-bottom:0;}
+.num{font-variant-numeric:tabular-nums;font-weight:700;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.filter-bar .label{font-size:.85rem;font-weight:800;color:var(--muted);}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.86rem;font-weight:700;cursor:pointer;
+  transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-light);color:var(--brand);}
+.filter-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{position:relative;margin-left:auto;min-width:220px;flex:1 1 240px;max-width:320px;}
+.search-box input{
+  width:100%;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.88rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(63,138,184,.18);}
+.empty-hint{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  font-size:1rem;font-weight:800;color:var(--brand-deep);cursor:pointer;
+  padding:1rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-q .ico{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--bg);border:1px solid var(--line);display:grid;place-items:center;font-weight:800;color:var(--brand);transition:transform .25s ease;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.93rem;}
+.faq-a-inner{padding:0 1.2rem 1.1rem;}
+
+/* commentary / quotes */
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.panel h3{margin-top:0;}
+.panel p:last-child{margin-bottom:0;}
+blockquote{
+  margin:1rem 0;padding:.9rem 1.1rem;border-left:4px solid var(--accent-soft);
+  background:#fdf6f2;border-radius:0 10px 10px 0;color:var(--ink-soft);font-size:.93rem;
+}
+
+/* action bar */
+.action-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;cursor:pointer;
+  font-family:inherit;font-size:.86rem;font-weight:800;padding:.45rem .95rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);transition:.2s;
+}
+.btn:hover{border-color:var(--brand-light);color:var(--brand);}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.btn.on.like{background:var(--accent);border-color:var(--accent);}
+.btn.on.save{background:var(--brand-deep);border-color:var(--brand-deep);}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:700;box-shadow:0 10px 30px rgba(20,64,95,.35);
+  opacity:0;pointer-events:none;transition:.28s ease;z-index:120;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,32,44,.55);z-index:130;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0;}
+.modal .close{
+  border:0;background:var(--bg);border-radius:8px;padding:.35rem .7rem;cursor:pointer;
+  font-weight:800;color:var(--ink-soft);float:right;font-family:inherit;
+}
+.modal .close:focus-visible{outline:3px solid var(--accent);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:100;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(20,64,95,.32);display:none;place-items:center;
+}
+.to-top.show{display:grid;}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#cfe2ef;padding:3rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{font-size:.9rem;color:#b7d0e2;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#cfe2ef;}
+.site-footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#9dbcd3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(20,64,95,.14);
+    padding:.6rem 0;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;width:92%;margin:0 auto;}
+  .main-nav a{padding:.7rem .6rem;border-radius:8px;}
+  .header-inner{position:relative;}
+  .hero{padding:2.8rem 0 2.4rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .filter-bar .search-box{margin-left:0;max-width:none;}
+  .footer-grid{grid-template-columns:1fr;}
+  .article-item{grid-template-columns:1fr;}
+  .article-item time{justify-self:start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  .reveal{opacity:1;transform:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="日韩股市开盘下跌 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>日韩股市开盘下跌</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#snapshot">早盘速览</a></li>
+        <li><a href="#drivers">下跌动因</a></li>
+        <li><a href="#sectors">板块结构</a></li>
+        <li><a href="#briefs">市场快讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>亚太开盘观察 · 2026年12月3日</span>
+        <h1 id="heroTitle">日韩股市开盘下跌，<em>亚太风险偏好转向谨慎</em></h1>
+        <p class="lead">东京与首尔两地主要指数在早盘同步走低，权重科技与出口制造板块承压，资金转向防御与内需方向。本页围绕日韩股市开盘下跌这一核心现象，梳理盘面结构、行业线索与交易节奏，帮助读者读懂早盘波动背后的逻辑。</p>
+        <div class="hero-meta">
+          <span class="chip">日经225早盘走弱</span>
+          <span class="chip">KOSPI 指数低开</span>
+          <span class="chip">出口链条承压</span>
+          <span class="chip">避险情绪升温</span>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="早盘指数速览">
+        <h2>早盘指数速览</h2>
+        <div class="quote-row"><span class="name">日经225</span><span class="val down">-1.12%</span></div>
+        <div class="quote-row"><span class="name">东证TOPIX</span><span class="val down">-0.94%</span></div>
+        <div class="quote-row"><span class="name">韩国KOSPI</span><span class="val down">-1.06%</span></div>
+        <div class="quote-row"><span class="name">韩国KOSDAQ</span><span class="val down">-1.38%</span></div>
+        <div class="quote-row"><span class="name">美元兑日元</span><span class="val">156.4</span></div>
+        <p class="hero-note">数据为早盘阶段示意口径，仅用于说明日韩股市开盘下跌的盘面氛围，不构成投资建议。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="snapshot" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">Market Snapshot</span>
+        <h2>早盘速览：两地指数低开，成交结构偏防御</h2>
+        <p>日韩股市开盘下跌并非单一事件，而是外部利率预期、汇率波动与本地资金调仓共同作用的结果。早盘前九十分钟，两地市场呈现明显的低开高走后再回落走势，说明多空分歧仍然较大。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=800&q=70" alt="东京证券交易所交易屏幕显示日经指数早盘下跌数据" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">日本市场</span>
+            <h3>日经225低开后反复震荡</h3>
+            <p>权重半导体设备与汽车板块领跌，内需零售、医药逆势翻红，指数在早盘低位反复测试支撑。</p>
+            <div class="card-foot"><span>早盘观察</span><span>6 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=800&q=70" alt="首尔金融街区写字楼与韩国股市KOSPI开盘行情" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">韩国市场</span>
+            <h3>KOSPI 权重股分化明显</h3>
+            <p>电池与半导体龙头承压，防务、食品饮料相对抗跌，外资在开盘阶段保持净卖出节奏。</p>
+            <div class="card-foot"><span>盘面结构</span><span>5 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=70" alt="交易员分析亚太市场汇率与利率数据以判断日韩股市走势" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">宏观线索</span>
+            <h3>汇率与利率预期再度成为焦点</h3>
+            <p>日元与韩元同步偏弱，叠加海外利率预期反复，成为日韩股市开盘下跌的重要外部推手。</p>
+            <div class="card-foot"><span>政策观察</span><span>7 分钟阅读</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="drivers">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">Drivers</span>
+        <h2>下跌动因：三条主线解释早盘压力</h2>
+        <p>把日韩股市开盘下跌拆开看，外部定价、产业周期与本地资金行为构成三条相互交织的主线。理解这三条主线，比单纯盯住跌幅数字更有意义。</p>
+      </div>
+      <div class="grid-2">
+        <div class="panel reveal">
+          <h3>一、外部利率与美元流动性预期</h3>
+          <p>海外长端利率在近几个交易日反复抬升，市场对降息节奏的分歧扩大。对估值高度敏感的成长板块而言，折现率预期的变化会直接压缩估值空间，日经225中的半导体设备、精密制造等权重股因此率先承压。</p>
+          <p>美元流动性预期同时影响外资在新兴与发达亚太市场的配置节奏。当日韩股市开盘下跌时，往往可以观察到外资在早盘阶段的集中减仓行为，这种节奏性卖出会放大指数的开盘缺口。</p>
+        </div>
+        <div class="panel reveal">
+          <h3>二、出口产业链的订单与库存周期</h3>
+          <p>日韩两地权重结构高度依赖出口制造链条。汽车、半导体、电池材料与显示面板的库存周期变化，会通过盈利预期快速传导至股价。近期部分环节出现补库放缓迹象，成为压制指数的重要产业变量。</p>
+          <p>当产业端缺乏新增催化时，市场更容易被宏观情绪主导，于是日韩股市开盘下跌往往呈现"权重拖累、题材散乱"的特征，资金在板块之间快速切换而非整体撤退。</p>
+        </div>
+        <div class="panel reveal">
+          <h3>三、本地资金的防御性调仓</h3>
+          <p>临近财年与季度考核节点，本地机构倾向于降低高波动仓位，增配现金流稳定的内需与公用事业标的。这种调仓在开盘阶段表现明显，也是指数低开后难以迅速收复的原因之一。</p>
+          <p>同时，个人投资者的逆势买入为市场提供一定缓冲，但难以改变早盘的整体方向。日韩股市开盘下跌因此更多体现为结构切换，而非全面风险释放。</p>
+        </div>
+        <div class="panel reveal">
+          <h3>四、情绪指标与波动率抬升</h3>
+          <p>波动率指标在早盘抬升，期权市场的避险需求增加，反映参与者对短期方向的不确定感上升。历史经验显示，波动率快速抬升阶段的日韩股市开盘下跌，往往伴随成交量的阶段性放大。</p>
+          <p>不过，波动率抬升本身并不必然指向趋势性下跌。若后续外部数据缓和、汇率企稳，早盘缺口存在被部分回补的可能，关键在于成交量能否在回升过程中同步改善。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sectors" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">Sector Map</span>
+        <h2>板块结构：谁在拖累，谁在抵抗</h2>
+        <p>用板块视角观察日韩股市开盘下跌，可以更清晰地识别资金流向。下表按早盘涨跌与资金动向整理主要板块的相对表现，便于读者建立结构化的盘面印象。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <caption>日韩主要板块早盘表现对照（示意口径）</caption>
+          <thead>
+            <tr><th scope="col">板块</th><th scope="col">所属市场</th><th scope="col">早盘涨跌</th><th scope="col">资金动向</th><th scope="col">观察要点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>半导体设备</td><td>日本</td><td class="num down">-2.3%</td><td>外资净卖出</td><td>估值对利率敏感度高</td></tr>
+            <tr><td>汽车整车</td><td>日本</td><td class="num down">-1.5%</td><td>机构减仓</td><td>汇率与海外需求双重影响</td></tr>
+            <tr><td>医药健康</td><td>日本</td><td class="num" style="color:#1f7a52">+0.6%</td><td>防御性流入</td><td>现金流稳定受青睐</td></tr>
+            <tr><td>电池材料</td><td>韩国</td><td class="num down">-2.1%</td><td>外资净卖出</td><td>产业链价格仍在寻底</td></tr>
+            <tr><td>半导体</td><td>韩国</td><td class="num down">-1.4%</td><td>多空分歧</td><td>库存周期位置关键</td></tr>
+            <tr><td>食品饮料</td><td>韩国</td><td class="num" style="color:#1f7a52">+0.9%</td><td>本地资金流入</td><td>内需属性突出</td></tr>
+            <tr><td>防务工业</td><td>韩国</td><td class="num" style="color:#1f7a52">+1.2%</td><td>题材资金活跃</td><td>订单预期支撑</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid-2" style="margin-top:1.6rem">
+        <div class="panel reveal">
+          <h3>拖累项：高估值成长与出口制造</h3>
+          <p>半导体设备、电池材料与汽车板块是本次日韩股市开盘下跌的主要拖累项。它们共同的特征是海外收入占比高、估值对利率敏感、盈利预期与全球库存周期绑定紧密。当外部环境出现扰动时，这类资产往往最先被减仓。</p>
+        </div>
+        <div class="panel reveal">
+          <h3>抵抗项：内需消费与防御资产</h3>
+          <p>医药、食品饮料与公用事业在早盘获得资金流入，反映市场在不确定性上升时偏好确定性现金流。防务工业则受订单预期推动，成为题材资金集中的方向。结构分化说明市场并未全面悲观。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="briefs">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">Briefs</span>
+        <h2>市场快讯：围绕早盘波动的十条观察</h2>
+        <p>以下条目以交易日节奏整理，覆盖指数、资金、汇率与产业消息，帮助读者在日韩股市开盘下跌的背景下快速把握重点。可使用标签筛选或搜索框定位感兴趣的内容。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="快讯筛选">
+        <span class="label">筛选：</span>
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="jp" aria-pressed="false">日本市场</button>
+        <button class="filter-btn" data-filter="kr" aria-pressed="false">韩国市场</button>
+        <button class="filter-btn" data-filter="macro" aria-pressed="false">宏观汇率</button>
+        <button class="filter-btn" data-filter="industry" aria-pressed="false">产业动态</button>
+        <div class="search-box">
+          <label class="sr-only" for="briefSearch">搜索快讯</label>
+          <input type="search" id="briefSearch" placeholder="搜索关键词，如 半导体、汇率" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-2" id="briefList">
+        <article class="article-item" data-cat="jp" data-text="日经225 低开 半导体设备 权重 估值">
+          <time datetime="2026-12-03">12月3日</time>
+          <div><h3>日经225低开，半导体设备权重拖累明显</h3><p>开盘阶段指数跳空低开，半导体设备与精密制造板块贡献主要跌幅，内需医药逆势走强，指数在低位反复测试支撑。</p></div>
+        </article>
+        <article class="article-item" data-cat="kr" data-text="KOSPI 电池材料 外资 净卖出 分化">
+          <time datetime="2026-12-03">12月3日</time>
+          <div><h3>KOSPI权重分化，电池材料承压</h3><p>电池材料龙头早盘走弱，外资保持净卖出节奏，食品饮料与防务工业相对抗跌，市场呈现明显的结构切换特征。</p></div>
+        </article>
+        <article class="article-item" data-cat="macro" data-text="日元 韩元 汇率 美元 波动">
+          <time datetime="2026-12-03">12月3日</time>
+          <div><h3>日元与韩元同步偏弱，汇率成为早盘焦点</h3><p>两地货币对美元走弱，进口成本与外资配置节奏受到影响，汇率波动被视为日韩股市开盘下跌的重要外部变量。</p></div>
+        </article>
+        <article class="article-item" data-cat="macro" data-text="利率 预期 降息 长端 估值">
+          <time datetime="2026-12-03">12月3日</time>
+          <div><h3>海外长端利率反复，成长估值承压</h3><p>市场对降息节奏的分歧扩大，折现率预期变化直接压缩高估值板块空间，成长股在早盘表现弱于价值股。</p></div>
+        </article>
+        <article class="article-item" data-cat="industry" data-text="半导体 库存 周期 补库 订单">
+          <time datetime="2026-12-03">12月3日</time>
+          <div><h3>半导体库存周期进入观察窗口</h3><p>部分环节补库节奏放缓，订单能见度下降，产业端缺乏新增催化，使指数更容易被宏观情绪主导。</p></div>
+        </article>
+        <article class="article-item" data-cat="jp" data-text="日本 内需 医药 防御 现金流">
+          <time datetime="2026-12-03">12月3日</time>
+          <div><h3>日本内需与医药获防御性资金流入</h3><p>在日韩股市开盘下跌的背景下，现金流稳定的内需标的获得本地机构增配，医药板块早盘小幅翻红。</p></div>
+        </article>
+        <article class="article-item" data-cat="kr" data-text="防务 工业 订单 题材 资金 韩国">
+          <time datetime="2026-12-03">12月3日</time>
+          <div><h3>韩国防务工业逆势活跃</h3><p>订单预期支撑下，防务工业成为早盘少数上涨方向，题材资金集中度提升，与权重板块形成明显反差。</p></div>
+        </article>
+        <article class="article-item" data-cat="industry" data-text="汽车 整车 出口 海外需求 汇率">
+          <time datetime="2026-12-03">12月3日</time>
+          <div><h3>汽车板块承压，汇率与海外需求双重影响</h3><p>整车企业早盘走弱，海外需求预期与汇率波动共同压制估值，出口链条成为指数下跌的重要来源。</p></div>
+        </article>
+        <article class="article-item" data-cat="macro" data-text="波动率 期权 避险 成交量">
+          <time datetime="2026-12-03">12月3日</time>
+          <div><h3>波动率抬升，避险需求阶段性增加</h3><p>期权市场避险需求上升，成交量阶段性放大，反映参与者对短期方向的不确定感增强。</p></div>
+        </article>
+        <article class="article-item" data-cat="jp" data-text="机构 调仓 财年 考核 防御">
+          <time datetime="2026-12-03">12月3日</time>
+          <div><h3>机构调仓节奏影响早盘方向</h3><p>临近考核节点，本地机构降低高波动仓位，增配防御资产，调仓行为放大了开盘阶段的指数波动。</p></div>
+        </article>
+      </div>
+      <p class="empty-hint" id="briefEmpty">没有匹配的快讯，请尝试其他关键词或切换筛选标签。</p>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">FAQ</span>
+        <h2>常见问答：读懂日韩股市开盘下跌</h2>
+        <p>把读者最常提出的问题集中回答，帮助建立对早盘波动的理性认知。</p>
+      </div>
+      <div class="reveal">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日韩股市开盘下跌通常由哪些因素触发？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">常见触发因素包括海外利率与流动性预期变化、汇率波动、出口产业链的订单与库存周期调整，以及本地机构在考核节点前后的防御性调仓。这些因素往往同时出现，形成叠加效应。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">早盘下跌是否意味着全天必然收跌？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">不一定。早盘阶段流动性相对有限，情绪容易放大波动。若午后外部数据缓和、汇率企稳，指数存在回补部分缺口的可能，关键要看成交量在回升过程中能否同步改善。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么半导体与电池板块对指数影响较大？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">两地指数的权重结构高度集中于出口制造链条，半导体与电池材料市值占比高、海外收入占比大，且估值对利率敏感。当这类权重股调整时，指数容易被动承压。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通读者应如何跟踪后续变化？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">可以关注三个维度：一是汇率与长端利率的方向，二是产业端的订单与库存数据，三是成交量与波动率的变化。三者结合观察，比单看指数涨跌更有参考价值。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本页内容是否构成投资建议？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">本页为市场现象观察与信息整理，所引数据为示意口径，旨在帮助理解日韩股市开盘下跌背后的结构逻辑，不构成任何形式的投资建议，读者应独立判断并注意风险。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="outlook">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">Outlook</span>
+        <h2>后市观察：从早盘波动到趋势判断</h2>
+        <p>日韩股市开盘下跌本身是时点现象，真正需要关注的是波动背后的结构变化能否延续。以下三条观察线索可作为后续跟踪的框架。</p>
+      </div>
+      <div class="grid-3">
+        <div class="panel reveal">
+          <h3>汇率能否企稳</h3>
+          <p>日元与韩元若能在关键区间企稳，外资减仓压力有望缓和，早盘缺口被回补的概率随之提升。反之，汇率持续偏弱会继续压制风险偏好。</p>
+        </div>
+        <div class="panel reveal">
+          <h3>成交量是否配合</h3>
+          <p>指数回升需要成交量同步放大来确认。若回升过程中量能不足，说明买盘承接有限，波动可能延续；量价配合良好则意味着分歧逐步收敛。</p>
+        </div>
+        <div class="panel reveal">
+          <h3>产业催化是否出现</h3>
+          <p>出口链条需要新的订单或库存信号来打破僵局。产业层面的边际改善，比宏观情绪的短期修复更能支撑趋势性行情。</p>
+        </div>
+      </div>
+      <blockquote class="reveal">观察日韩股市开盘下跌时，不妨把注意力从"跌了多少"转向"谁在跌、谁在涨、资金往哪里去"。结构信息往往比指数点位更能说明问题。</blockquote>
+
+      <div class="action-bar reveal" aria-label="互动操作">
+        <button class="btn like" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♥</span> <span id="likeText">关注本观察</span> <span id="likeCount">128</span></button>
+        <button class="btn save" id="saveBtn" aria-pressed="false"><span aria-hidden="true">★</span> <span id="saveText">收藏本页</span></button>
+        <button class="btn" id="copyBtn">复制链接</button>
+        <button class="btn" id="shareBtn">分享提示</button>
+        <button class="btn" id="authorBtn">作者信息</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>日韩股市开盘下跌</h3>
+        <p>聚焦东京与首尔两地市场的早盘表现，围绕日韩股市开盘下跌整理指数速览、板块结构、下跌动因与后市观察，服务于关注亚太市场节奏的读者。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#snapshot">早盘速览</a></li>
+          <li><a href="#drivers">下跌动因</a></li>
+          <li><a href="#sectors">板块结构</a></li>
+          <li><a href="#briefs">市场快讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li>日经225早盘行情</li>
+          <li>韩国KOSPI低开</li>
+          <li>亚太市场风险偏好</li>
+          <li>日元韩元汇率</li>
+          <li>出口产业链库存周期</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 东洋市场观察 · 本页内容为市场现象整理，不构成投资建议</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">关闭</button>
+    <h3 id="modalTitle">作者信息</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "日韩股市开盘下跌",
+  "alternateName": "日韩股市早盘观察",
+  "url": "https://example.com/",
+  "description": "聚焦日韩股市开盘下跌，解读日经225与韩国KOSPI早盘走低的原因、板块结构与资金动向，提供亚太市场风险观察与后市研判。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "东洋市场观察"
+  },
+  "dateModified": "2026-12-03",
+  "mainEntity": {
+    "@type": "Article",
+    "headline": "日韩股市开盘下跌：早盘行情与板块结构观察",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "author": { "@type": "Organization", "name": "东洋市场观察" },
+    "about": ["日韩股市开盘下跌", "日经225", "韩国KOSPI", "亚太市场"]
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeText = document.getElementById('likeText');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    likeText.textContent = liked ? '已关注' : '关注本观察';
+    showToast(liked ? '已加入关注，感谢支持' : '已取消关注');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saveText = document.getElementById('saveText');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('on', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveText.textContent = saved ? '已收藏' : '收藏本页';
+    showToast(saved ? '已收藏本页，可稍后回看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, text: '日韩股市开盘下跌：早盘行情与板块结构观察', url: url })
+        .then(function(){ showToast('分享已完成'); })
+        .catch(function(){ showToast('分享已取消，可复制链接手动分享'); });
+    } else {
+      showToast('可复制页面链接，分享给关注亚太市场的朋友');
+    }
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var closeBtn = document.getElementById('modalClose');
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('show');
+    closeBtn.focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+
+  closeBtn.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('show')) closeModal(); });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('作者信息', '<p><strong>东洋市场观察</strong> 是一支关注亚太资本市场的编辑小组，长期跟踪东京与首尔两地的早盘节奏、板块结构与资金流向。</p><p>本页以“日韩股市开盘下跌”为观察切口，通过指数速览、动因拆解与板块对照，帮助读者在信息密集的早盘阶段建立清晰框架。</p><p>联系方式：observer@example.com<br>更新日期：2026年12月3日</p>');
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 快讯筛选与搜索 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var briefList = document.getElementById('briefList');
+  var briefItems = Array.prototype.slice.call(briefList.querySelectorAll('.article-item'));
+  var briefSearch = document.getElementById('briefSearch');
+  var briefEmpty = document.getElementById('briefEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = briefSearch.value.trim().toLowerCase();
+    var visible = 0;
+    briefItems.forEach(function(item){
+      var matchCat = activeFilter === 'all' || item.getAttribute('data-cat') === activeFilter;
+      var text = (item.getAttribute('data-text') + ' ' + item.textContent).toLowerCase();
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    briefEmpty.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  briefSearch.addEventListener('input', applyFilter);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 滚动显现 */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
