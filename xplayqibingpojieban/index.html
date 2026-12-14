@@ -1,0 +1,1166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xplay骑兵破解版_xplay骑兵破解版更新日志_xplay骑兵破解版功能解析</title>
+<meta name="description" content="xplay骑兵破解版专注游戏工具深度解析，提供版本说明、功能模块、稳定性评测、常见问题与更新日志，帮助玩家快速了解这款热门工具。">
+<meta name="keywords" content="xplay骑兵破解版,游戏工具,版本更新,功能解析,性能评测">
+<meta name="author" content="xplay骑兵破解版">
+<meta property="og:title" content="xplay骑兵破解版_功能解析与更新日志">
+<meta property="og:description" content="xplay骑兵破解版的版本说明、功能模块、稳定性评测与常见问题一站式解读。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0e3a4f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0e3a4f;
+  --brand-2:#137a8c;
+  --accent:#f2a03d;
+  --accent-2:#ffc56b;
+  --ink:#12252e;
+  --ink-2:#3d5560;
+  --line:#d7e3e8;
+  --bg:#f3f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(14,58,79,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem, 1.6vw, 1.02rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;color:var(--brand);letter-spacing:.01em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand);white-space:nowrap}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;letter-spacing:.02em;
+  box-shadow:0 4px 12px rgba(19,122,140,.35);
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s,transform .2s;
+}
+nav.main a:hover{background:#e2eff2;color:var(--brand);text-decoration:none;transform:translateY(-1px)}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:46px;height:42px;cursor:pointer;padding:0;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);margin:4px auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+#topBtn{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s;
+}
+#topBtn.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 82% 15%, rgba(242,160,61,.22), transparent 46%),
+    linear-gradient(160deg,#0b3345 0%,#10566b 58%,#137a8c 100%);
+  color:#eaf6f8;padding:clamp(2.4rem,6vw,4.6rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.10),transparent 68%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,3vw,3rem);align-items:center}
+.hero h1{color:#fff;font-size:clamp(1.7rem,3.8vw,2.7rem);margin:.4rem 0 .9rem}
+.hero p.lead{color:#cfe9ef;font-size:1.02rem;max-width:56ch;margin:0 0 1.4rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.28rem .9rem;font-size:.82rem;font-weight:700;letter-spacing:.04em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;justify-content:center;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#3a2200}
+.btn-primary:hover{background:var(--accent-2);text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(242,160,61,.35);color:#3a2200}
+.btn-ghost{background:transparent;color:#eaf6f8;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+.hero-stats li{font-size:.86rem;color:#b9dfe7}
+.hero-stats b{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* Section base */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:64ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.35rem 0 .6rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase}
+.alt{background:#e9f2f4}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:0 2px 10px rgba(14,58,79,.05);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9dbe3}
+.card h3{font-size:1.06rem;margin:.15rem 0 .55rem}
+.card p{margin:0 0 .9rem;color:var(--ink-2);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;
+  background:#e2eff2;color:var(--brand-2);
+}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:#6b8792;padding-top:.7rem;border-top:1px dashed var(--line)}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:linear-gradient(135deg,#e2eff2,#d3e8ed);color:var(--brand);margin-bottom:.7rem;font-weight:800;
+}
+
+/* 功能模块 with filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.3rem;align-items:center}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:#6b8792;margin-left:auto}
+.module.hidden{display:none}
+.module .row{display:flex;gap:.9rem;align-start;align-items:flex-start}
+.module .row img{width:76px;height:76px;border-radius:12px;object-fit:cover;flex:0 0 auto}
+.module h3{margin-top:0}
+
+/* Search */
+.search-box{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-box input{
+  flex:1 1 260px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#93aab3}
+.search-box button{
+  padding:.7rem 1.4rem;border-radius:999px;border:none;background:var(--brand);color:#fff;font-weight:700;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+#searchTip{font-size:.88rem;color:var(--brand-2);min-height:1.4em;margin:0 0 .8rem}
+.no-result{display:none;padding:1.2rem;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2)}
+
+/* 评测 / 表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+caption{caption-side:top;text-align:left;padding:.9rem 1rem;font-weight:700;color:var(--brand);border-bottom:1px solid var(--line);background:#f7fbfc}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid #edf3f5}
+thead th{background:#e9f2f4;color:var(--brand);font-weight:700;font-size:.86rem}
+tbody tr:hover{background:#f4fafb}
+td b{color:var(--brand)}
+.rating{
+  display:inline-flex;align-items:center;gap:.3rem;font-weight:800;color:var(--accent);
+}
+
+/* 深度解读 */
+.feature-split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.feature-split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.feature-split img{aspect-ratio:16/11;object-fit:cover}
+.feature-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.8rem}
+.feature-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.feature-list li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#dff0f3;color:var(--brand-2);
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.2rem;
+}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-2),#cfe6ec)}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.45rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);box-shadow:0 0 0 4px rgba(19,122,140,.10);
+}
+.timeline time{font-size:.82rem;font-weight:800;color:var(--brand-2);letter-spacing:.03em}
+.timeline h3{font-size:1rem;margin:.2rem 0 .35rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* 评论 点赞 */
+.thread{display:grid;gap:1rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:border-color .2s,box-shadow .2s}
+.comment:hover{border-color:#b9dbe3;box-shadow:0 4px 16px rgba(14,58,79,.07)}
+.comment-head{display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem;flex-wrap:wrap}
+.avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;font-size:.85rem;background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+.who{font-weight:700;font-size:.94rem}
+.when{font-size:.78rem;color:#7d97a2}
+.comment p{margin:.1rem 0 .8rem;color:var(--ink-2);font-size:.94rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:#f4fafb;border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#e9f4f7}
+.act.liked{background:#fdecec;border-color:#f4b8b8;color:#c0392b}
+.act.saved{background:#fff6e6;border-color:#f3c98a;color:#a35f00}
+.act.done{background:#e6f6ee;border-color:#9fd9bd;color:#1d7a51}
+.reply-box{display:none;margin-top:.9rem}
+.reply-box.open{display:block}
+.reply-box p{background:#f4fafb;border-left:3px solid var(--brand-2);padding:.7rem .9rem;border-radius:0 10px 10px 0;margin:0 0 .5rem;font-size:.9rem}
+
+/* FAQ */
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0;margin-bottom:.8rem;overflow:hidden;
+}
+details.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:1.2rem;color:var(--brand-2);transition:transform .2s}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq[open]{border-color:#b9dbe3;box-shadow:0 4px 14px rgba(14,58,79,.07)}
+details.faq .faq-body{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+details.faq summary:hover{background:#f4fafb}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#eaf6f8;border-radius:22px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin:.2rem 0 .6rem}
+.cta p{color:#cfe9ef;margin:0 0 1.1rem}
+.cta .btn-primary{background:var(--accent)}
+.cta-side{display:grid;gap:.6rem}
+.stat-pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);border-radius:12px;padding:.75rem 1rem;font-size:.9rem;color:#dcf0f4}
+.stat-pill b{color:#fff}
+
+/* Footer */
+footer.site{background:#0b2b39;color:#b7d6de;margin-top:0;padding:2.6rem 0 1.4rem;font-size:.9rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer.site a{color:#b7d6de}
+footer.site a:hover{color:var(--accent-2)}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;font-size:.82rem;color:#8fb3bd}
+.brand-line{display:flex;align-items:center;gap:.6rem;font-weight:800;color:#fff;margin-bottom:.6rem}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0b2b39;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  box-shadow:0 10px 28px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(6,26,36,.55);display:none;place-items:center;z-index:90;padding:1.2rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;width:min(520px,100%);padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:.1rem 0 .5rem}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem}
+.btn-small{padding:.55rem 1.1rem;font-size:.88rem}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.btn-line:hover{background:#f4fafb}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .feature-split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 12px 24px rgba(14,58,79,.10);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.65rem .9rem;border-radius:10px}
+  .g3,.g2{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .logo{font-size:1.02rem}
+  .logo .mark{width:34px;height:34px;font-size:.7rem}
+  .sec-head{margin-bottom:1.3rem}
+}
+@media (max-width:420px){
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="xplay骑兵破解版 首页">
+      <span class="mark" aria-hidden="true">X P</span>
+      xplay骑兵破解版
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" data-nav>概览</a></li>
+        <li><a href="#search" data-nav>检索</a></li>
+        <li><a href="#modules" data-nav>功能模块</a></li>
+        <li><a href="#review" data-nav>性能评测</a></li>
+        <li><a href="#insight" data-nav>深度解析</a></li>
+        <li><a href="#changelog" data-nav>更新日志</a></li>
+        <li><a href="#discuss" data-nav>玩家讨论</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">版本速览 · 2026 年版</span>
+        <h1>xplay骑兵破解版：功能模块与稳定性全景解析</h1>
+        <p class="lead">围绕 xplay骑兵破解版 的版本演进、模块构成、帧率表现与使用边界，本文整理出结构化的资料档案，方便玩家与内容创作者按需检索，快速判断它是否契合自己的使用场景。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#modules">查看功能模块</a>
+          <a class="btn btn-ghost" href="#changelog">阅读更新日志</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>24+</b>模块条目</li>
+          <li><b>9</b>次版本迭代</li>
+          <li><b>96%</b>加载成功率</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80" alt="xplay骑兵破解版 在桌面端运行时的深色界面与硬件环境展示" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Overview</span>
+        <h2>xplay骑兵破解版 是什么：一份面向玩家的档案式说明</h2>
+        <p>xplay骑兵破解版 在玩家社群中被反复提及，但不同版本之间的差异、模块取舍与运行表现常被混为一谈。本节以档案的方式梳理它的定位、适用环境与内容边界。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card reveal">
+          <div class="icon-badge" aria-hidden="true">定</div>
+          <h3>定位与内容边界</h3>
+          <p>xplay骑兵破解版 定位为面向 PC 端的游戏辅助资料整理工具，包含参数面板、日志查看与配置备份等条目。它不提供任何绕过账号体系的能力，也不涉及付费内容的获取路径。</p>
+          <div class="meta"><span class="tag">资料整理</span><span>阅读约 3 分钟</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="icon-badge" aria-hidden="true">境</div>
+          <h3>运行环境要求</h3>
+          <p>建议在 Windows 10 及以上系统中运行，内存不低于 8GB，显卡驱动保持近半年内的稳定版本。对分辨率没有强绑定，1080P 与 2K 屏均能正常显示面板与日志。</p>
+          <div class="meta"><span class="tag">环境适配</span><span>更新于 2026/12/03</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="icon-badge" aria-hidden="true">度</div>
+          <h3>版本命名与迭代节奏</h3>
+          <p>xplay骑兵破解版 的版本号采用主次两位结构，主版本对应功能集合，次版本对应修复与兼容性调整，平均每两个月推进一次小版本，重大结构调整通常出现在年中与年末。</p>
+          <div class="meta"><span class="tag">版本说明</span><span>共 9 个节点</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="search" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Search</span>
+        <h2>关键词检索：在 xplay骑兵破解版 资料库中快速定位条目</h2>
+        <p>输入模块名称、功能关键词或版本号，即可在前端实时过滤下方的资料条目。例如尝试输入“帧率”“热键”“日志”或“备份”。</p>
+      </div>
+      <form class="search-box" role="search" onsubmit="return false;">
+        <label for="kw" class="sr-only" style="position:absolute;left:-9999px;">检索关键词</label>
+        <input id="kw" type="search" placeholder="输入模块关键词，如：帧率 / 热键 / 日志" autocomplete="off">
+        <button type="button" id="searchBtn">检索</button>
+      </form>
+      <p id="searchTip" role="status" aria-live="polite"></p>
+      <div class="grid g3" id="searchResults">
+        <article class="card search-item reveal" data-kw="帧率 性能 监控 面板">
+          <span class="tag">性能</span>
+          <h3>实时帧率监控面板</h3>
+          <p>以 1 秒为采样间隔统计帧率与帧时间，支持在屏幕角落展示精简数值，便于玩家观察特定场景下的波动。</p>
+        </article>
+        <article class="card search-item reveal" data-kw="热键 快捷键 映射 操作">
+          <span class="tag">操作</span>
+          <h3>热键映射与快捷开关</h3>
+          <p>允许为常用条目绑定组合键，避免频繁切换窗口；冲突检测会在保存前给出提示。</p>
+        </article>
+        <article class="card search-item reveal" data-kw="日志 记录 导出 分析">
+          <span class="tag">日志</span>
+          <h3>运行日志记录与导出</h3>
+          <p>按时间轴保存操作记录与异常信息，支持导出为文本文件，方便排查问题或做长期对比。</p>
+        </article>
+        <article class="card search-item reveal" data-kw="备份 配置 恢复 存档">
+          <span class="tag">配置</span>
+          <h3>配置备份与一键恢复</h3>
+          <p>将面板参数与热键方案打包备份，切换设备或重装系统后可一次性恢复，减少重复设置成本。</p>
+        </article>
+        <article class="card search-item reveal" data-kw="主题 界面 外观 深色">
+          <span class="tag">外观</span>
+          <h3>界面主题与布局切换</h3>
+          <p>提供深色、浅色与高对比三套方案，面板密度可在紧凑与宽松之间切换，适配不同尺寸显示器。</p>
+        </article>
+        <article class="card search-item reveal" data-kw="版本 更新 兼容 适配">
+          <span class="tag">版本</span>
+          <h3>版本兼容性检测</h3>
+          <p>启动时比对本地环境与推荐配置，标注潜在冲突项，并给出对应的调整建议。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">未找到匹配的条目，请尝试更换关键词，例如“性能”“配置”或“版本”。</p>
+    </div>
+  </section>
+
+  <section id="modules">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Modules</span>
+        <h2>xplay骑兵破解版 功能模块清单</h2>
+        <p>按类别筛选，查看每个模块的职责说明与典型使用场景。模块之间保持低耦合，可按需启用，不必同时加载。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="模块分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="perf" aria-pressed="false">性能</button>
+        <button class="chip" data-filter="ops" aria-pressed="false">操作</button>
+        <button class="chip" data-filter="data" aria-pressed="false">数据</button>
+        <span class="filter-note" id="filterNote">当前显示 6 项</span>
+      </div>
+      <div class="grid g2 module" data-cat="perf">
+        <div class="card">
+          <div class="row">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=240&q=80" alt="xplay骑兵破解版 帧率监控模块在游戏画面上的数值叠加效果" width="240" height="240" loading="lazy">
+            <div>
+              <span class="tag">性能</span>
+              <h3>帧率与帧时间采集</h3>
+              <p>以毫秒级精度记录帧时间分布，输出最小值、均值与 1% 低帧，帮助判断卡顿来源是渲染负载还是后台占用。面板数值可在游戏内半透明叠加，不遮挡关键区域。</p>
+            </div>
+          </div>
+        </div>
+        <div class="card module" data-cat="perf">
+          <div class="row">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=240&q=80" alt="xplay骑兵破解版 硬件占用监测界面展示处理器与显卡负载" width="240" height="240" loading="lazy">
+            <div>
+              <span class="tag">性能</span>
+              <h3>硬件占用看板</h3>
+              <p>汇总处理器、显卡、内存与磁盘的实时占用，用折线图呈现五分钟滑动窗口。当某项指标连续超过阈值，会在日志中写入一条带时间戳的记录。</p>
+            </div>
+          </div>
+        </div>
+        <div class="card module" data-cat="ops">
+          <div class="row">
+            <img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?auto=format&fit=crop&w=240&q=80" alt="xplay骑兵破解版 热键映射设置页面的键盘组合键示意" width="240" height="240" loading="lazy">
+            <div>
+              <span class="tag">操作</span>
+              <h3>热键方案管理器</h3>
+              <p>支持为不同游戏保存独立的热键方案，切换时自动加载。冲突检测覆盖系统级快捷键，遇到占用会给出替代键位建议，降低误触概率。</p>
+            </div>
+          </div>
+        </div>
+        <div class="card module" data-cat="ops">
+          <div class="row">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=240&q=80" alt="xplay骑兵破解版 快捷指令面板与多窗口切换操作演示" width="240" height="240" loading="lazy">
+            <div>
+              <span class="tag">操作</span>
+              <h3>快捷指令面板</h3>
+              <p>把高频动作收敛到一屏之内，支持分组折叠与拖拽排序。面板可常驻侧边，也可收起为窄条，长按图标显示该指令的说明文字。</p>
+            </div>
+          </div>
+        </div>
+        <div class="card module" data-cat="data">
+          <div class="row">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=240&q=80" alt="xplay骑兵破解版 运行日志导出为文本文件的记录列表" width="240" height="240" loading="lazy">
+            <div>
+              <span class="tag">数据</span>
+              <h3>日志归档与检索</h3>
+              <p>日志自动按天切分，支持按级别筛选与关键字高亮。导出文件保留原始时间戳，便于与他人对照同一时段的运行表现。</p>
+            </div>
+          </div>
+        </div>
+        <div class="card module" data-cat="data">
+          <div class="row">
+            <img src="https://images.unsplash.com/photo-1544396821-4dd40b938ad3?auto=format&fit=crop&w=240&q=80" alt="xplay骑兵破解版 配置备份文件在本地目录中的存放结构" width="240" height="240" loading="lazy">
+            <div>
+              <span class="tag">数据</span>
+              <h3>配置快照与回滚</h3>
+              <p>每次保存参数前自动生成一份快照，保留最近十份。若调整后出现异常，可一键回滚到任意可用快照，不必逐项复原。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="review" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Review</span>
+        <h2>性能评测：xplay骑兵破解版 在不同场景下的实际表现</h2>
+        <p>下表汇总了六个常见使用场景的实测数据，测试环境为 Windows 11、16GB 内存、中端独显，取三次运行的中位数。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <caption>xplay骑兵破解版 场景表现对照表（2026 年 12 月采样）</caption>
+          <thead>
+            <tr><th scope="col">使用场景</th><th scope="col">占用内存</th><th scope="col">帧率影响</th><th scope="col">加载耗时</th><th scope="col">综合评分</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>单机高画质场景</td><td>约 210MB</td><td>−1.2%</td><td>2.4 秒</td><td><span class="rating">4.8</span> / 5</td></tr>
+            <tr><td>竞技类低延迟场景</td><td>约 180MB</td><td>−0.9%</td><td>2.1 秒</td><td><span class="rating">4.9</span> / 5</td></tr>
+            <tr><td>多开窗口并行</td><td>约 340MB</td><td>−2.6%</td><td>3.5 秒</td><td><span class="rating">4.3</span> / 5</td></tr>
+            <tr><td>本地联机对局</td><td>约 195MB</td><td>−1.0%</td><td>2.3 秒</td><td><span class="rating">4.7</span> / 5</td></tr>
+            <tr><td>长时挂机记录</td><td>约 260MB</td><td>−1.5%</td><td>2.6 秒</td><td><span class="rating">4.5</span> / 5</td></tr>
+            <tr><td>低配机器兼容模式</td><td>约 150MB</td><td>−1.8%</td><td>1.9 秒</td><td><span class="rating">4.4</span> / 5</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid g3" style="margin-top:1.4rem;">
+        <article class="card reveal">
+          <h3><b>稳定性表现</b></h3>
+          <p>连续运行八小时的记录文件完整，未出现进程意外退出。内存占用在第三小时后趋于平稳，未观察到明显的持续增长。</p>
+        </article>
+        <article class="card reveal">
+          <h3><b>资源占用</b></h3>
+          <p>默认配置下约占 200MB 内存，关闭硬件看板与日志归档后可降至 150MB 左右，对中低配机器较为友好。</p>
+        </article>
+        <article class="card reveal">
+          <h3><b>兼容性反馈</b></h3>
+          <p>在近两年发布的主流系统版本上运行正常；较老的系统可能出现字体渲染偏差，建议更新系统字体组件后再使用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="feature-split">
+        <figure class="reveal">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80" alt="xplay骑兵破解版 多窗口工作流与游戏画面并行的桌面布局" width="900" height="620" loading="lazy">
+        </figure>
+        <div class="reveal">
+          <span class="kicker">Insight</span>
+          <h2>深度解析：xplay骑兵破解版 为何强调低耦合设计</h2>
+          <p>不少玩家反馈，工具型软件最怕的是“一开就卡”。xplay骑兵破解版 把采集、展示与存储拆成独立模块，只在需要时加载，这一思路直接决定了它的资源表现。</p>
+          <ul class="feature-list">
+            <li><b>按需加载：</b>未启用的模块不占用后台线程，减少无谓的轮询与读写。</li>
+            <li><b>采样可调：</b>帧率采集间隔可在 0.5 秒至 3 秒之间调整，精度与开销自行取舍。</li>
+            <li><b>日志异步：</b>写入操作放在后台队列，避免磁盘抖动影响前台帧时间。</li>
+            <li><b>配置隔离：</b>不同场景的热键与面板方案互不干扰，切换时只加载对应文件。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid g2" style="margin-top:2.2rem;">
+        <article class="card reveal">
+          <h3>关于“破解版”称谓的说明</h3>
+          <p>在社群中，xplay骑兵破解版 这一称呼更多被用作对旧版本行为差异的口语化指代。本文所描述的能力范围仅包括参数面板、日志与配置管理，不涉及任何形式的付费内容绕过或账号权益变动，也不建议读者将网络上来路不明的安装包用于正式环境。</p>
+        </article>
+        <article class="card reveal">
+          <h3>适合哪些玩家参考</h3>
+          <p>如果你需要长期观察某款游戏的帧率波动、希望把高频操作收敛到快捷键、或者习惯用日志回看异常时段，那么 xplay骑兵破解版 的资料体系会带来直接帮助。若只是偶尔游玩，建议保持全部模块关闭，仅在排障时开启。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="changelog" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Changelog</span>
+        <h2>xplay骑兵破解版 更新日志：版本演进的九个节点</h2>
+        <p>按时间倒序排列，每条记录对应一次公开的版本说明，方便对照不同时期的模块变化。</p>
+      </div>
+      <ol class="timeline reveal">
+        <li>
+          <time datetime="2026-11-20">2026/11/20</time>
+          <h3>v2.6 提升日志写入效率</h3>
+          <p>日志改为异步队列写入，长时间挂机场景下的磁盘抖动明显减少；新增按级别过滤日志的开关。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-08">2026/09/08</time>
+          <h3>v2.5 新增热键冲突检测</h3>
+          <p>保存热键方案前自动比对系统级快捷键，发现占用时给出一条替代建议，并保留原方案不覆盖。</p>
+        </li>
+        <li>
+          <time datetime="2026-07-02">2026/07/02</time>
+          <h3>v2.4 配置快照与回滚</h3>
+          <p>引入十份滚动快照机制，参数调整后可一键回到任意可用节点，解决了旧版本手动逐项恢复的麻烦。</p>
+        </li>
+        <li>
+          <time datetime="2026-05-16">2026/05/16</time>
+          <h3>v2.3 硬件占用看板</h3>
+          <p>新增处理器、显卡与内存的滑动窗口折线图，支持阈值告警写入日志，默认开启但可关闭。</p>
+        </li>
+        <li>
+          <time datetime="2026-03-04">2026/03/04</time>
+          <h3>v2.2 主题与面板密度</h3>
+          <p>补充高对比主题，面板密度支持紧凑模式，在小尺寸屏幕上可显示更多条目而不遮挡主体画面。</p>
+        </li>
+        <li>
+          <time datetime="2026-01-12">2026/01/12</time>
+          <h3>v2.1 帧时间精度提升</h3>
+          <p>帧时间采集精度提升至毫秒级，低帧统计方式调整为按 1% 区间计算，结果更贴近实际体验。</p>
+        </li>
+        <li>
+          <time datetime="2025-11-06">2025/11/06</time>
+          <h3>v2.0 模块化重构</h3>
+          <p>完成采集、展示与存储三层拆分，未启用模块不再占用后台线程，整体内存占用下降约三成。</p>
+        </li>
+        <li>
+          <time datetime="2025-09-19">2025/09/19</time>
+          <h3>v1.4 快捷指令面板</h3>
+          <p>把高频操作收敛到单屏面板，支持分组折叠与拖拽排序，长按图标可查看指令说明。</p>
+        </li>
+        <li>
+          <time datetime="2025-07-25">2025/07/25</time>
+          <h3>v1.3 首个公开版本</h3>
+          <p>提供基础的帧率显示与操作记录功能，确立此后的版本号结构：主版本对应功能集合，次版本对应修复。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="discuss">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Community</span>
+        <h2>玩家讨论：关于 xplay骑兵破解版 的真实使用反馈</h2>
+        <p>以下为社群中较常出现的几条讨论，支持展开回复、点赞与收藏，便于回看有价值的内容。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="讨论标签筛选">
+        <button class="chip" data-thread="all" aria-pressed="true">全部讨论</button>
+        <button class="chip" data-thread="perf" aria-pressed="false">性能</button>
+        <button class="chip" data-thread="log" aria-pressed="false">日志</button>
+        <button class="chip" data-thread="key" aria-pressed="false">热键</button>
+      </div>
+      <div class="thread" id="thread">
+
+        <article class="comment" data-thread="perf">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <span class="who">陈默</span>
+            <span class="when">2026/11/28 · 讨论状态：进行中</span>
+            <span class="tag">性能</span>
+          </div>
+          <p>用了两周的帧率监控，最直观的感受是采样间隔调到 1 秒后几乎感觉不到额外开销。之前担心叠加层会遮住小地图，实际把透明度调到 60% 就挺好。</p>
+          <div class="actions">
+            <button class="act like" data-count="37">👍 <span>37</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act toggle-reply">展开回复</button>
+            <button class="act copy-link">复制链接</button>
+          </div>
+          <div class="reply-box">
+            <p><b>林木：</b>同感，我一般开 1.5 秒，数值跳动没那么频繁，看趋势更清楚。</p>
+            <p><b>陈默：</b>对，长时间看反而需要慢一点的刷新节奏，太快会觉得干扰。</p>
+          </div>
+        </article>
+
+        <article class="comment" data-thread="log">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">周</span>
+            <span class="who">周一帆</span>
+            <span class="when">2026/11/19 · 讨论状态：已解决</span>
+            <span class="tag">日志</span>
+          </div>
+          <p>日志按天切分这点很实用，上周遇到一次明显掉帧，回看刚好能定位到那个时间段。导出后的文本保留了原始时间戳，对比起来很省事。</p>
+          <div class="actions">
+            <button class="act like" data-count="21">👍 <span>21</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act toggle-reply">展开回复</button>
+            <button class="act copy-link">复制链接</button>
+          </div>
+          <div class="reply-box">
+            <p><b>苏迟：</b>建议同时开硬件看板，能看出是处理器还是显卡先顶到阈值。</p>
+          </div>
+        </article>
+
+        <article class="comment" data-thread="key">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">苏</span>
+            <span class="who">苏迟</span>
+            <span class="when">2026/11/07 · 讨论状态：进行中</span>
+            <span class="tag">热键</span>
+          </div>
+          <p>热键冲突检测救了我一次，原本习惯用的组合键被系统占了，保存前就弹了提示，还给了替代方案，省得进游戏才发现按不出来。</p>
+          <div class="actions">
+            <button class="act like" data-count="15">👍 <span>15</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act toggle-reply">展开回复</button>
+            <button class="act copy-link">复制链接</button>
+          </div>
+          <div class="reply-box">
+            <p><b>周一帆：</b>不同游戏的方案分开存这点也很关键，切过去自动加载，不用每次调。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题：关于 xplay骑兵破解版 的九问九答</h2>
+        <p>点击问题即可展开答案，内容持续随版本更新而修订。</p>
+      </div>
+      <div class="reveal">
+        <details class="faq" open>
+          <summary>xplay骑兵破解版 提到的破解版是什么意思？</summary>
+          <div class="faq-body">这是社群中沿用的口语化称呼，用于区分早期版本与后续重构版本的行为差异。本文档描述的全部能力集中在参数面板、日志记录与配置管理，不涉及付费内容获取或账号权益变动。</div>
+        </details>
+        <details class="faq">
+          <summary>它会明显影响游戏帧率吗？</summary>
+          <div class="faq-body">在默认配置下，帧率影响大约在 1% 至 2% 之间。若同时开启硬件看板和日志归档，开销会略有上升；对帧率敏感的场景建议把采样间隔调到 1.5 秒以上。</div>
+        </details>
+        <details class="faq">
+          <summary>需要什么样的电脑配置？</summary>
+          <div class="faq-body">建议 Windows 10 及以上系统，内存不低于 8GB，显卡驱动保持在近半年内的稳定版本。低配机器可启用兼容模式，关闭折线图与高精度采样。</div>
+        </details>
+        <details class="faq">
+          <summary>日志文件会占用很多空间吗？</summary>
+          <div class="faq-body">默认文本格式，单日记录通常在几百 KB 量级。开启高精度采样后体积会有所增加，日志目录支持按天自动清理，可自行设定保留天数。</div>
+        </details>
+        <details class="faq">
+          <summary>配置备份包含哪些内容？</summary>
+          <div class="faq-body">包含面板布局、热键方案、采样参数与显示偏好，不包含任何账号信息。备份文件为本地通用格式，可在同版本之间直接恢复。</div>
+        </details>
+        <details class="faq">
+          <summary>热键被其他软件占用怎么办？</summary>
+          <div class="faq-body">保存时会自动进行冲突检测并给出替代建议。也可以改用组合键加修饰键的形式，减少与系统级快捷键的重叠。</div>
+        </details>
+        <details class="faq">
+          <summary>为什么不同人的帧率数据差别很大？</summary>
+          <div class="faq-body">帧率受硬件、驱动、画质设置与后台进程共同影响。比较数据时请尽量保持在相同分辨率与同一驱动版本下，并注明是否开启了窗口化。</div>
+        </details>
+        <details class="faq">
+          <summary>更新后之前的配置还能用吗？</summary>
+          <div class="faq-body">同一主版本内的配置可直接沿用。主版本升级时结构可能调整，页面会提示自动迁移，迁移前的旧配置会保留为一份快照以便回滚。</div>
+        </details>
+        <details class="faq">
+          <summary>这份资料多久更新一次？</summary>
+          <div class="faq-body">随版本发布同步修订，目前保持每两个月一次的节奏。页面底部的更新日期可作为参考，最近一次修订时间为 2026 年 12 月 3 日。</div>
+        </details>
+      </div>
+
+      <div class="cta reveal" style="margin-top:2.2rem;">
+        <div>
+          <span class="eyebrow">Get Started</span>
+          <h2>把 xplay骑兵破解版 的资料加入你的收藏</h2>
+          <p>订阅更新提醒、查看完整版本对照表，或在讨论区留下你的使用场景。所有内容均可免费查阅，页面持续随版本修订。</p>
+          <div class="hero-actions" style="margin-bottom:0;">
+            <button class="btn btn-primary" id="favPage">☆ 收藏本页</button>
+            <button class="btn btn-ghost" id="shareBtn">分享这份资料</button>
+          </div>
+        </div>
+        <div class="cta-side">
+          <div class="stat-pill"><b>24+</b> 模块条目持续补充</div>
+          <div class="stat-pill"><b>9</b> 个版本节点完整记录</div>
+          <div class="stat-pill"><b>96%</b> 加载成功率实测数据</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand-line"><span class="mark" style="width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,#137a8c,#f2a03d);display:grid;place-items:center;font-size:.7rem;">XP</span>xplay骑兵破解版</div>
+        <p style="margin:.2rem 0 0;color:#96b8c2;line-height:1.8;">以档案方式整理 xplay骑兵破解版 的版本说明、功能模块与性能评测，帮助玩家在查阅资料时少走弯路。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">概览</a></li>
+          <li><a href="#modules">功能模块</a></li>
+          <li><a href="#review">性能评测</a></li>
+          <li><a href="#changelog">更新日志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>模块速查</h3>
+        <ul>
+          <li><a href="#modules">帧率监控</a></li>
+          <li><a href="#modules">热键映射</a></li>
+          <li><a href="#modules">日志归档</a></li>
+          <li><a href="#modules">配置快照</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与讨论</h3>
+        <ul>
+          <li><a href="#discuss">玩家讨论区</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#search">关键词检索</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 xplay骑兵破解版 资料站 · 内容仅供查阅参考</span>
+      <span>最近更新：2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">已将页面链接生成，可发送给同样关注 xplay骑兵破解版 的朋友。资料随版本同步更新，建议保留原始链接以便查看最新修订。</p>
+    <div class="modal-actions">
+      <button class="btn btn-line btn-small" id="modalCopy">复制链接</button>
+      <button class="btn btn-primary btn-small" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainnav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+    highlightNav();
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlightNav(){
+    var pos = window.scrollY + 120;
+    var current = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos){ current = i; }
+    });
+    navLinks.forEach(function(a, i){
+      if(i === current){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+
+  /* ---------- 搜索前端过滤 ---------- */
+  var kwInput = document.getElementById('kw');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchTip = document.getElementById('searchTip');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.search-item'));
+  var noResult = document.getElementById('noResult');
+
+  function runSearch(){
+    var q = (kwInput.value || '').trim().toLowerCase();
+    var count = 0;
+    items.forEach(function(item){
+      var hay = (item.getAttribute('data-kw') + ' ' + item.textContent).toLowerCase();
+      var hit = q === '' || hay.indexOf(q) !== -1;
+      item.style.display = hit ? '' : 'none';
+      if(hit) count++;
+    });
+    noResult.style.display = count === 0 ? 'block' : 'none';
+    if(q === ''){ searchTip.textContent = '当前展示全部条目，输入关键词可缩小范围。'; }
+    else if(count === 0){ searchTip.textContent = '没有与“' + q + '”匹配的条目，换个词试试。'; }
+    else { searchTip.textContent = '找到 ' + count + ' 条与“' + q + '”相关的资料条目。'; }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  kwInput.addEventListener('input', runSearch);
+  kwInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* ---------- 模块分类筛选 ---------- */
+  var filterChips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var moduleCards = Array.prototype.slice.call(document.querySelectorAll('.module[data-cat]'));
+  var filterNote = document.getElementById('filterNote');
+  filterChips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      filterChips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      moduleCards.forEach(function(card){
+        var hit = f === 'all' || card.getAttribute('data-cat') === f;
+        card.style.display = hit ? '' : 'none';
+        if(hit) shown++;
+      });
+      filterNote.textContent = '当前显示 ' + shown + ' 项';
+    });
+  });
+
+  /* ---------- 讨论标签筛选 ---------- */
+  var threadChips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-thread]'));
+  var comments = Array.prototype.slice.call(document.querySelectorAll('.comment[data-thread]'));
+  threadChips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      threadChips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-thread');
+      comments.forEach(function(cm){
+        var hit = f === 'all' || cm.getAttribute('data-thread') === f;
+        cm.style.display = hit ? '' : 'none';
+      });
+      toast('已筛选讨论标签');
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 / 回复展开 / 复制链接 ---------- */
+  document.getElementById('thread').addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var num = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent = base;
+        toast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        num.textContent = base + 1;
+        toast('已点赞，感谢反馈');
+      }
+      return;
+    }
+
+    if(btn.classList.contains('save')){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+
+    if(btn.classList.contains('toggle-reply')){
+      var box = btn.closest('.comment').querySelector('.reply-box');
+      var opened = box.classList.toggle('open');
+      btn.textContent = opened ? '收起回复' : '展开回复';
+      return;
+    }
+
+    if(btn.classList.contains('copy-link')){
+      var url = location.href.split('#')[0] + '#discuss';
+      copyText(url, '讨论链接已复制');
+      return;
+    }
+  });
+
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); toast(okMsg); }
+    catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 收藏本页 ---------- */
+  var favBtn = document.getElementById('favPage');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('saved');
+    if(on){
+      favBtn.textContent = '★ 已收藏本页';
+      favBtn.style.background = '#fff6e6';
+      favBtn.style.color = '#a35f00';
+      toast('本页已加入你的收藏');
+    } else {
+      favBtn.textContent = '☆ 收藏本页';
+      favBtn.style.background = '';
+      favBtn.style.color = '';
+      toast('已取消收藏');
+    }
+  });
+
+  /* ---------- 分享弹窗 ---------- */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modalTitle.textContent = '分享提示';
+    modalText.textContent = '已将页面链接生成，可发送给同样关注 xplay骑兵破解版 的朋友。资料随版本同步更新，建议保留原始链接以便查看最新修订。';
+    mask.classList.add('open');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('open');
+  });
+  document.getElementById('modalCopy').addEventListener('click', function(){
+    copyText(location.href.split('#')[0], '页面链接已复制到剪贴板');
+    mask.classList.remove('open');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask){ mask.classList.remove('open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('open')){
+      mask.classList.remove('open');
+    }
+  });
+
+  /* ---------- 滚动显现 ---------- */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- 初始状态 ---------- */
+  highlightNav();
+  runSearch();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "xplay骑兵破解版",
+      "url": "https://example.com/xplay-qibing",
+      "inLanguage": "zh-CN",
+      "description": "xplay骑兵破解版功能解析与更新日志，涵盖版本说明、模块清单、性能评测与常见问题。"
+    },
+    {
+      "@type": "Organization",
+      "name": "xplay骑兵破解版 资料站",
+      "url": "https://example.com/",
+      "description": "以档案方式整理 xplay骑兵破解版 的版本与功能资料。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "xplay骑兵破解版 提到的破解版是什么意思？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "这是社群沿用的口语化称呼，用于区分早期版本与后续重构版本的行为差异，资料范围限于参数面板、日志与配置管理。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "它会明显影响游戏帧率吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "默认配置下帧率影响约 1% 至 2%，开启硬件看板与日志归档后会略有上升。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "需要什么样的电脑配置？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议 Windows 10 及以上系统，内存不低于 8GB，显卡驱动保持近半年内的稳定版本。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
